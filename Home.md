@@ -17,10 +17,10 @@ Welcome to the Fallout-4-VR-Body wiki!
 
 With FRIK 0.0.47 and above, both individual weapons and the scope reticles (if [Better Scopes VR](https://www.nexusmods.com/fallout4/mods/61214) is installed) can be repositioned. Repositioning requires the use of two inputs.
 
-| ini Setting  | Quest 2 | Index | 
-|---|---|---|
-| `RepositionButtonID` | Offhand trigger |  |  |  |
-| `OffHandActivateButtonID` | Offhand X |  |  |  |
+| ini Setting  | Default (int / enum)| Quest 2 | Index | 
+|---|---|---|---|
+| `RepositionButtonID` | 33 / vr::EVRButtonId::k_EButton_SteamVR_Trigger | Offhand trigger |  |  |  |
+| `OffHandActivateButtonID` | 7 / vr::EVRButtonId::k_EButton_A |Offhand X |  |  |  |
 
 ## Recommended Settings
 
