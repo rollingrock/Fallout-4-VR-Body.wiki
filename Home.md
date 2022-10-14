@@ -1,18 +1,5 @@
 Welcome to the Fallout-4-VR-Body wiki!
 
-- [Repositioning](#repositioning)
-  * [Recommended Settings](#recommended-settings)
-  * [Weapon Repositioning](#weapon-repositioning)
-    + [Weapon Rotation](#weapon-rotation)
-    + [Weapon Position](#weapon-position)
-    + [Reset Weapon Position](#reset-weapon-position)
-  * [Scope Reticle Repositioning](#scope-reticle-repositioning)
-  * [Reticle Position](#reticle-position)
-  * [Reticle Reset](#reticle-reset)
-- [Scope Zoom Toggling](#scope-zoom-toggling)
-
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 # Repositioning
 
 With FRIK 0.0.47 and above, both individual weapons and the scope reticles (if [Better Scopes VR](https://www.nexusmods.com/fallout4/mods/61214) is installed) can be repositioned. Repositioning requires the use of two inputs.
