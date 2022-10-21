@@ -17,6 +17,8 @@ All saved files can be found in `\Data\F4SE\Plugins\frik_weapon_offsets`. There 
 3. `Weapon-offHand.json` - The offhand offset.
 4. `Weapon-offHand-PowerArmor.json` - The offhand offset for wearing Power Armor.
 
+Files are reread when a new weapon is detected. Edits can be made externally while the game is running and will be reflected by swapping weapons.
+
 ## Recommended Settings
 
 These settings are recommended during repositioning and can be restored after repositioning.
