@@ -2,7 +2,7 @@ Welcome to the Fallout-4-VR-Body wiki!
 
 # Repositioning
 
-With FRIK 0.0.47 and above, both individual weapons and the scope reticles (if [Better Scopes VR](https://www.nexusmods.com/fallout4/mods/61214) is installed) can be repositioned. Repositioning requires the use of two inputs.
+With FRIK 0.0.47 and above, both individual weapons and the scope reticles (if [Better Scopes VR](https://www.nexusmods.com/fallout4/mods/61214) is installed) can be repositioned. Repositioning requires the use of two inputs. Please help fill this in for different HMDs. Button numbers are defined [here](https://github.com/ValveSoftware/openvr/blob/v1.23.7/headers/openvr.h#L981-L1011).
 
 | ini Setting  | Default (int / enum)| Quest 2 | Index | 
 |---|---|---|---|
