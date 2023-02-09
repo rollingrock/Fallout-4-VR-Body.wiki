@@ -9,6 +9,15 @@ With FRIK 0.0.47 and above, both individual weapons and the scope reticles (if [
 | `RepositionButtonID` | 33 / vr::EVRButtonId::k_EButton_SteamVR_Trigger | Offhand trigger |  |  |  |
 | `OffHandActivateButtonID` | 7 / vr::EVRButtonId::k_EButton_A |Offhand X |  |  |  |
 
+## Enable Repositioning
+
+Use the FRIK holotape or edit the  `\Data\F4SE\Plugins\FRIK.ini` (before loading Fallout) to enable repositioning. The default setting is disabled. After you've adjusted, you may want to turn it off to avoid accidental repositioning.
+
+```ini
+# Weapon and scope reposition settings
+EnableRepositionMode = true
+```
+
 ## File location
 
 All saved files can be found in `\Data\F4SE\Plugins\frik_weapon_offsets`. There can be four types of file which can be shared with others.
