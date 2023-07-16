@@ -101,7 +101,7 @@ Scopes may need to be calibrated so the reticles are true to the impact.
 2. Bring scope close to HMD to enter scope zoom mode. (Default 20 units, BetterScopesVR ini `lookScopeDistanceThreshold`)
 3. Bring offhand close to scope (default 15 units `ScopeAdjustDistance`)
 4. Hold `RepositionButtonID` until haptic pulse (default 1 second `HoldDelay`) to enter reposition mode.
-5. Use main hand analog stick to adjust reticle.
+5. Use main hand analog stick to adjust reticle. Movement sensitivity configurable in BetterScopesVR.ini `retMoveInterval`.
 6. Release `RepositionButtonID` to save.
 
 ## Reticle Reset
