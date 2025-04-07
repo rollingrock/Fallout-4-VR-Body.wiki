@@ -1,4 +1,5 @@
-## New Pipboy and Configuration Menu Guide (v69)
+[![image](https://github.com/user-attachments/assets/4b2fcc2c-c98d-45cd-8010-15ef7562a9db)](https://www.youtube.com/watch?v=-ckofGjqbhY)  
+Check the video: https://www.youtube.com/watch?v=-ckofGjqbhY
 
 ### New Config Mode
 - **Activation**: Press and hold both sticks down  
