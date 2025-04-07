@@ -1,12 +1,12 @@
 Welcome to the FRIK wiki!
 
 ### Shortcuts
-Open Main Configuration - Press & hold both thumbsticks.
-Open Pipboy Configuration - While Pipboy is open, press & hold right thumbstick.
+Open Main Configuration - Press & hold both thumbsticks ('Sprint' & 'Favorites' buttons).
+Open Pipboy Configuration - While Pipboy is open, press & hold right thumbstick ('Favorites' button).
 
 ### Body Adjustments
-Use main configuration mode or FRIK.ini to fine tune your avatar body.
-Use selfie mode to see how you body looks in the world.
+Use main configuration mode or "FRIK.ini" to fine tune your avatar body.
+Use selfie mode to see how your body looks in the world.
 Make sure to adjust both in and out of power armor.
 
 ### Pipboy Configuration
@@ -14,7 +14,7 @@ Only applicable is using on-wrist Pipboy.
 Note: Game window must be in-focus for primary hand control to work.
 
 ### Weapon Grip Modes
-Mode 1: Hhand automatically snap to the barrel when in range, move hand quickly to let go.
+Mode 1: Hand automatically snap to the barrel when in range, move hand quickly to let go.
 Mode 2: Hand automatically snap to the barrel when in range, press grip button to let go.
 Mode 3: Holding grip button to snap to the barrel, release to let go.
 Mode 4: Press grip button to snap to the barrel, press again to let go.
