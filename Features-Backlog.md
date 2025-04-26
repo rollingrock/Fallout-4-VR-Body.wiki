@@ -10,6 +10,7 @@
 ### P2
 - Fix primary hand not aligning with weapon when using offhand gripping. May need to rotate weapon off its center of gravity.
 - Find solution for throwable weapons hovering above primary hand.
+- Find solution for better on-wrist Pipboy interaction with thumbsticks controllers.
 
 ### Backlog
 - Fix Pipboy on right arm not working.
