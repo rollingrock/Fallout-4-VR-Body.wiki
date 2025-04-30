@@ -10,6 +10,7 @@
 - Fixed "Back of Hand UI" moving around and get hidden for some weapons.
 - Fixed left-handed weapon adjustment and separate saved files from right-handed.
 - Fixed left-handed main and pipboy config UI being inverted.
+- Fixed left-handed melee weapon position and rotation.
 
 ## v0.72
 
