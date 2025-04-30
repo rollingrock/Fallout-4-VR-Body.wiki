@@ -4,6 +4,7 @@
 - Improve adjustment accuracy by using controllers thumbsticks.
 - Create default adjustments for most game weapons (mostly right-handed).
 - Support "Back of Hand UI" position adjustment globally and per weapon.
+- Support putting torch (flashlight) on right arm when Pipboy is on left.
 - Fixed vanilla scope misalignment with weapon after adjustment.
 - Fixed offhand gripping position adjustment misc issues.
 - Fixed "Back of Hand UI" moving around and get hidden for some weapons.
