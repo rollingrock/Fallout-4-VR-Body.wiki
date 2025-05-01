@@ -65,3 +65,11 @@ Usually due to **permission issues**. Try:
 ## Can I have Holsters for my weapons?
 
 Check out **CylonSurfer's** excellent mod:  [Virtual Holsters](https://www.nexusmods.com/fallout4/mods/51224)
+
+## I don't like the built-in torch, how to remove it?
+1. Open xEdit (F4VREdit)
+2. Click on FRIK.esp
+3. Select "Pipboy" under Armor
+4. Find and Remove "PowerArmorHelmetLightOverride"
+
+![image](https://github.com/user-attachments/assets/fec4c7d4-2c2d-4f80-9b7a-1d177ebdfb5d)
