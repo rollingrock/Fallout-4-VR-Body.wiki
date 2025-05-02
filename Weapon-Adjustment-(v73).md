@@ -3,7 +3,7 @@
 ## Defaults
 FRIK ships with 160+ embedded pre-created offset files covering vanilla weapons (including throwables) in right-handed mode.  
 It should just work for most players but it's probable that changing VR scale (or something) will cause misalignment. This is what Weapon Adjustment config is for.  
-Note: See [[Resetting]] behavior.
+Note: See "Resetting" behavior.
 
 ## Enable Adjustment Config
 
