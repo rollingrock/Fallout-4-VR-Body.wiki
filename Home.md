@@ -30,4 +30,4 @@ Most configuration is stored in FRIK.ini file. Much more than can be configured 
 Enable FRIK.ini auto reloading to have changed loaded live into the running game to experience the effects.  
 CAUTION: FRIK.ini auto reload will override in-game configuration changes.  
 
-*Location*: `Documents\My Games\Fallout4VR\FRIK_Config`
+*Location*: `%USERPROFILE%\Documents\My Games\Fallout4VR\FRIK_Config`
