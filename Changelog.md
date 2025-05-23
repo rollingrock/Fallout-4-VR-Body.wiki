@@ -1,4 +1,7 @@
 ## v0.74 (in-development)
+- Fixed two-handed weapon rotation around the adjusted position to keep primary hand on stock.
+- Fixed two-handed aim direction vector calculation, fixing jarred aiming for weapons with large offsets.
+- Fixed two-handed offhand grip trigger area calculation resulting in hard grip triggering for weapons with large offsets.
 - Remove dependency on "[Fallout4 VR Tools](https://www.nexusmods.com/fallout4/mods/45167)" mod allowing the use of [OpenComposite](https://gitlab.com/znixian/OpenOVR).
 - Changed log file to `FRIK.log` and support rolling last 6 logs (FRIK.log, FRIK_1.log, ..., FRIK_6.log).
 - FRIK.ini file-watch to detect and live reload config without need for setting reload interval and having override issues.
