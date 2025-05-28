@@ -1,5 +1,6 @@
 ## v0.74 (in-development)
-- Fixed two-handed weapon rotation around the adjusted position to keep primary hand on stock.
+- Fixed two-handed weapon rotation around the adjusted position to keep stock near primary hand pivot.
+- Fixed in two-handed mode primary hand not rotating with the weapon to keep primary hand fully on stock.
 - Fixed two-handed aim direction vector calculation, fixing jarred aiming for weapons with large offsets.
 - Fixed two-handed offhand grip trigger area calculation resulting in hard grip triggering for weapons with large offsets.
 - Remove dependency on "[Fallout4 VR Tools](https://www.nexusmods.com/fallout4/mods/45167)" mod allowing the use of [OpenComposite](https://gitlab.com/znixian/OpenOVR).
