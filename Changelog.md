@@ -10,6 +10,7 @@
 - Fixed entering/existing power armor delay in camera height adjustment causing jarred movement.
 - Fixes jarred movement on jump landing and areas where there is a small gap in the ground like the exist platform of vault 111.
 - Fixed rare body invalid position after loading a save not from main menu.
+- Fixed unable to navigate pause menu if opened while doing weapon adjustment or Pipboy interaction.
 
 ## v0.73
 
