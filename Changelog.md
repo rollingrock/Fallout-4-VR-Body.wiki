@@ -9,6 +9,7 @@
 - Fixed laser weapons and minigun muzzle flash shown in incorrect location especially when using two-handed.
 - Fixed entering/existing power armor delay in camera height adjustment causing jarred movement.
 - Fixes jarred movement on jump landing and areas where there is a small gap in the ground like the exist platform of vault 111.
+- Fixed weapon not disabling when interacting with on-wrist Pipboy (broken in v72).
 - Fixed rare body invalid position after loading a save not from main menu.
 - Fixed unable to navigate pause menu if opened while doing weapon adjustment or Pipboy interaction.
 
