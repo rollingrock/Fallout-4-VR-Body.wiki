@@ -68,6 +68,14 @@ root->GetVariable("root.Menu_mc.CurrentPage.WorkshopsTab_mc.List_mc", nullptr, n
 root->GetVariable("root.Menu_mc.CurrentPage.PerksTab_mc.List_mc", nullptr, nullptr, 0);
 ```
 
+```
+// Press on Settlements list to navigate to map
+GFxValue workshopArgs[2];
+workshopArgs[0].SetString("XButton");
+workshopArgs[1].SetBool(false);
+root->Invoke("root.Menu_mc.CurrentPage.WorkshopsTab_mc.ProcessUserEvent", nullptr, workshopArgs, 2);
+```
+
 ### Map Tab Controls
 ```
 // Move Map
