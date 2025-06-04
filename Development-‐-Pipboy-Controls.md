@@ -1,3 +1,16 @@
+## Reverse Engineer
+Tools:
+- [jpexs-decompiler](https://github.com/jindrapetrik/jpexs-decompiler)
+- [B.A.E. - Bethesda Archive Extractor](https://www.nexusmods.com/fallout4/mods/78)
+ 
+Steps:
+1. Extract `Data\Fallout4 - Interface.ba2` file using BAE.
+2. Open relevant `.swf` file in `Interface`
+  - `PipboyMenu.swf`
+  - `Pipboy_InvPage.swf`
+  - etc.
+3. Look in `scripts` folder classes like 'PipboyMenu', 'PipboyPage', 'Pipboy_InvPage', 'StatusTab', etc.
+
 ## General Navigation
 ```
 // changes sub tabs
