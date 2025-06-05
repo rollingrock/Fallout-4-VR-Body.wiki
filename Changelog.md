@@ -9,6 +9,7 @@
 - Fixed weapon not disabling when interacting with on-wrist Pipboy (broken in v72).
 - Fixed need to have game window in-focus for Pipboy primary controller interactions.
 - Improve Pipboy close interaction by adding look away flag and look away threshold.
+- Improve Pipboy map primary controller interaction: switch world/local map by grip+trigger and zooming by grip+thumbstick.
 - Fixed rare body invalid position after loading a save not from main menu.
 - Fixed unable to navigate pause menu if opened while doing weapon adjustment or Pipboy interaction.
 - Live FRIK.ini reload using file-watch, removing the need for setting reload interval and having override issues.
