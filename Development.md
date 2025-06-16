@@ -66,6 +66,12 @@ We avoid including config files in the distributable to prevent user configurati
   - `crash-<date time>.log` for crash logs
   - use `tail -f "%USERPROFILE%\Documents\My Games\Fallout4VR\F4SE\Fallout4VRBody.log"` to tail the log
 
+- To be able to attach debugger and use breakpoint you need [Steamless](https://github.com/atom0s/Steamless)
+  - Get latest [Steamless](https://github.com/atom0s/Steamless/releases)
+  - Unpack `Fallout4VR.exe` (use default settings)
+  - Rename `Fallout4VR.exe.unpacked.exe` to `Fallout4VR.exe`
+  - Add `-ForceSteamLoader` argument when running the game via `f4sevr_loader.exe` (or you will get buffout was loaded too late)
+
 - Open win environment variables edit using `rundll32.exe sysdm.cpl,EditEnvironmentVariables`
 
 - Don't keep more than one `.dll` file in the `...\F4SE\Plugins` folder. For example, if you're backing up `FRIK.dll`, avoid renaming it to `FRIK_org.dll` in the same folder. This is because `F4SEVR` loads all `.dll` files in the directory, which results in the plugin being loaded twice. It appears to load plugins in alphabetical order, so `FRIK_org.dll` will be loaded after `FRIK.dll`, potentially causing issues and making it unclear why your code isn't running.
