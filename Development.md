@@ -10,8 +10,8 @@
 ## Building
 Clone repo and setup CommonLibF4 submodule:
 ```
-git clone https://github.com/ArthurHub/F4VRComfortSwim.git
-cd F4VRComfortSwim
+git clone https://github.com/rollingrock/Fallout-4-VR-Body.git
+cd Fallout-4-VR-Body
 git submodule update --init --recursive
 ```
 
@@ -19,7 +19,7 @@ Create VS2022 solution:
 ```
 cmake --preset default
 ```
-- Open `.../F4VRComfortSwim/build/F4VRComfortSwim.sln` in VS2022.
+- Open `.../Fallout-4-VR-Body/build/FRIK.sln` in VS2022.
   - Build and debug in VS as usual
   - Any project changes should be done in `CMakeLists.txt`
 - see `CMakeUserPresets.json.template` to customize presets by providing path for post-build event.
