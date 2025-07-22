@@ -30,7 +30,7 @@ Build and package:
 cmake --preset default
 cmake --build buildvr --config Release
 ```
-- Will automatically create a 7zip package of the mod in `F4VRComfortSwim/build/package`
+- Will automatically create a 7zip package of the mod in `build/package`
 
 ---
 
