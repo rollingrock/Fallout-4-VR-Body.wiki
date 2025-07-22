@@ -1,3 +1,7 @@
+## Runtime Requirements
+- [F4SE/VR](https://f4se.silverlock.org/)
+- [VR Address Library for F4SEVR Plugins](https://www.nexusmods.com/fallout4/mods/64879)
+
 ## Development Requirements
 - [CMake](https://cmake.org/)
 - [Vcpkg](https://github.com/microsoft/vcpkg)
@@ -6,10 +10,6 @@
   - Set environment variable `VCPKG_ROOT`. Example: `setx VCPKG_ROOT "C:\github\vcpkg"`
 - [Visual Studio Community 2022](https://visualstudio.microsoft.com/)
   - Desktop development with C++
-
-## Runtime Requirements
-- [F4SE/VR](https://f4se.silverlock.org/)
-- [VR Address Library for F4SEVR Plugins](https://www.nexusmods.com/fallout4/mods/64879)
 
 ## Building
 Clone repo and setup CommonLibF4 submodule:
