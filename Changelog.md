@@ -1,8 +1,11 @@
 ## v0.75 (in-development)
 - Migrated from F4SEVR to CommonLibF4 infrastructure.
 - Support moving flashlight to either left or right arm depending on the hand used to "grab" the flashlight from the head.
-- Fix rare Pipboy flashlight game crash.
 - Improve Pipboy dampening (reduce lagging, fix screen fly in on open, more stable holo screen)
+- Improve Pipboy physical operation by requiring free hand (no weapon) and not forcing looking directly at the Pipboy.
+- Stop running a bunch of code for non on-wrist pipboy setting.
+- Fixed bug with in-front pipboy double paging and operation issues.
+- Fixed rare Pipboy flashlight game crash.
 
 ## v0.74
 - Fixed two-handed weapon rotation around the adjusted position to keep stock near primary hand pivot.
