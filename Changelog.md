@@ -1,6 +1,7 @@
 ## v0.75 (in-development)
-- Migrated from F4SEVR to CommonLibF4 infrastructure.
+- Migrated from F4SEVR to CommonLibF4 infrastructure!!!
 - Support moving flashlight to either left or right arm depending on the hand used to "grab" the flashlight from the head.
+- Support removing embedded FRIK flashlight using FRIK.ini to easily use other flashlight mods.
 - Improve Pipboy dampening (reduce lagging, fix screen fly in on open, more stable holo screen)
 - Improve Pipboy physical operation by requiring free hand (no weapon) and not forcing looking directly at the Pipboy.
 - Stop running a bunch of code for non-on-wrist pipboy setting.
