@@ -1,4 +1,6 @@
-## v0.75 (in-development)
+## v0.76 (TBD)
+
+## v0.75
 - Migrated from F4SEVR to CommonLibF4 infrastructure!!!
 - Support moving flashlight to either left or right arm/hand depending on the hand used to "grab" the flashlight from the head.
 - Support removing embedded FRIK flashlight using FRIK.ini to easily use other flashlight mods.
