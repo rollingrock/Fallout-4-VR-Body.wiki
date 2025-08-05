@@ -49,7 +49,6 @@ If I, the developer, can reproduce the crash in 95% of the times I can fix it. H
   - The last confirmed new game conflict was for a combination of 3 mods with skeleton change ([#107](https://github.com/rollingrock/Fallout-4-VR-Body/issues/107)).
 
 
-
 ## When I launch the game, I do not see a body!
 It means FRIK was not loaded into your game.
 - Most commonly caused by not launching your game with `f4sevr_loader.exe`. Make sure you have your F4SEVR install up to date and that you're launching it correctly with your mod manager.
@@ -70,6 +69,17 @@ It's the **same** way you set up F4SE to launch with NMM:
 Now, whenever you start the game with Vortex, it will launch `F4SE_Launcher`.
 
 **Source:** [Nexus Mods Forum](https://forums.nexusmods.com/index.php?/topic/7064136-launching-fallout-4-with-f4se/)
+
+
+## Keep Moving and Shooting when Using On-Wrist Pipboy
+When using on-wrist Pipboy you should be able to use the thumbsticks without rotating, jumping, or firing the weapon.  
+If this is not the case, it means that one of FRIK script files failed to load.  
+The solution I found to work is:
+1. Disable FRIK.  
+  If using MO2, make sure the esp is also unchecked (Common for Mad God modlist).
+2. Load a game and make a new save.
+3. Re-enable FRIK.
+4. Load the new save.
 
 
 ## Armor / Power Armor obstructs my view!
