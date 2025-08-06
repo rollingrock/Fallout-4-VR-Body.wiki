@@ -87,6 +87,11 @@ The solution I found to work is:
 4. Load the new save.
 
 
+## Keep triggering VATS when using On-Wrist Pipboy
+You're probably using [Bullet Time VATS VR](https://www.nexusmods.com/fallout4/mods/72502) (default with Mad God modpack). It doesn't respect game VATS disabling logic.  
+I recommend using [VATS Tweaks](https://www.nexusmods.com/fallout4/mods/1064) instead with [VR Neutral VATS](https://www.nexusmods.com/fallout4/mods/47850) as it is superior in every way. 
+
+
 ## Armor / Power Armor obstructs my view!
 Honestly, this is somewhat intentional—you’re wearing **bulky armor**, and some line-of-sight issues are expected based on Bethesda’s mesh design.  
 Tip: Use configuration to move the body downwards or camera upwards a little if needed.
