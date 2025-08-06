@@ -71,6 +71,11 @@ Now, whenever you start the game with Vortex, it will launch `F4SE_Launcher`.
 **Source:** [Nexus Mods Forum](https://forums.nexusmods.com/index.php?/topic/7064136-launching-fallout-4-with-f4se/)
 
 
+## A Lot of Vanilla Weapons are Not Aligned in Hands
+You're probably using mods that contain fixes for VR that are not required anymore for FRIK and actually causing it. [VR Weapon Overhaul](https://www.nexusmods.com/fallout4/mods/64610) is a common one.  
+Either remove it, find a way to remove the VR fix in it, or adjust the weapon in FRIK using [Weapon Adjustment](https://github.com/rollingrock/Fallout-4-VR-Body/wiki/Weapon-Adjustment-Guide-(v73)).
+
+
 ## Keep Moving and Shooting when Using On-Wrist Pipboy
 When using on-wrist Pipboy you should be able to use the thumbsticks without rotating, jumping, or firing the weapon.  
 If this is not the case, it means that one of FRIK script files failed to load.  
