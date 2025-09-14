@@ -41,6 +41,7 @@ If I, the developer, can reproduce the crash in 95% of the times I can fix it. H
 - Logs are found in `%USERPROFILE%\Documents\My Games\Fallout4VR\F4SE`  
   - `crash-<date time>.log` for crash logs
   - `FRIK.log` for FRIK logs
+- Share the logs via [pastebin.com](https://pastebin.com)
 - **Bonus points** if you set `iLogLevel = 0` in FRIK.ini before reproducing the crash for more debug logs.
 
 ### Known Crashes
