@@ -14,7 +14,6 @@
 - Config for sitting gameplay.
 - Fix hand pose for left-handed weapon.
 - Fix Pipboy on right arm not working.
-- When exiting the Pipboy, if you have a weapon equipped but not drawn it will be drawn out.
 
 ## Requested
 Please put your feature requests here to be triaged.  
