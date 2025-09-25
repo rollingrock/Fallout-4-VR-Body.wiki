@@ -41,8 +41,9 @@ If I, the developer, can reproduce the crash in 95% of the times I can fix it. H
 - Logs are found in `%USERPROFILE%\Documents\My Games\Fallout4VR\F4SE`  
   - `crash-<date time>.log` for crash logs
   - `FRIK.log` for FRIK logs
+  - `f4sevr.log` and `f4sevr_loader.log` for mod loading failures.
 - Share the logs via [pastebin.com](https://pastebin.com)
-- **Bonus points** if you set `iLogLevel = 0` in FRIK.ini before reproducing the crash for more debug logs.
+- **Bonus points** if you set `iLogLevel = 0` in FRIK.ini before reproducing the crash for more debug logs (performance expensive).
 
 ### Known Crashes
 - Not updating `Fallout4Custom.ini` during manual install, see [installation](https://github.com/rollingrock/Fallout-4-VR-Body/wiki/Installation) wiki page.
