@@ -1,7 +1,8 @@
 ## v0.76 (WIP)
 
 - Improved Pipboy screen position configuration by adjust the screen itself.
-- Support all 3 degrees (heading, roll, attitude) for Pipboy screen rotation.
+- Added support all 3 degrees (heading, roll, attitude) for Pipboy screen rotation.
+- Added support for adjusting weapon scale (size) in weapon adjustment config.
 - Fixed issues with switching Pipboy game setting to "In Front" from "Wrist".
 - Fixed Pipboy auto-opens/closes if opened/closed with power button.
 - Fixed Pipboy can be opened when game pause menu is open.
