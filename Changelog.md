@@ -7,6 +7,7 @@
 - Fixed Pipboy auto-opens/closes if opened/closed with power button.
 - Fixed Pipboy can be opened when game pause menu is open.
 - Left-handed: Fixed hand pose for weapon holding with wither gun or melee holding pose (good but not perfect).
+- Left-handed: Fixed 15 more weapons offsets to match new hand pose.
 - Left-handed: Fixed Pipboy config UI position.
 - Left-handed: Fixed look at screen activation not working.
 - Left-handed: Fixed Pipboy screen shaking when moving right hand.
