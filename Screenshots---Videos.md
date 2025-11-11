@@ -1,10 +1,12 @@
 ## Screenshots
 
-<img width="762" height="633" alt="image" src="https://github.com/user-attachments/assets/3593b0f1-8115-4d38-98a4-b0f1e253b21a" />
+![VirtualDesktop Android-20251111-071140](https://github.com/user-attachments/assets/675cb571-68dd-4221-a5bc-9951f0033c07)
 
-<img width="686" height="573" alt="image" src="https://github.com/user-attachments/assets/9690d842-5fa7-4633-ae52-726651699c72" />
+![a342](https://github.com/user-attachments/assets/3593b0f1-8115-4d38-98a4-b0f1e253b21a)
 
-<img width="737" height="627" alt="image" src="https://github.com/user-attachments/assets/d4867224-33a6-4231-a789-2677d7cc2f9b" />  
+![a6545](https://github.com/user-attachments/assets/9690d842-5fa7-4633-ae52-726651699c72)
+
+![a7653](https://github.com/user-attachments/assets/d4867224-33a6-4231-a789-2677d7cc2f9b)
 
 
 ## Videos
