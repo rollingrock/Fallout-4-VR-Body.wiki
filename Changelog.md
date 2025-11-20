@@ -15,6 +15,7 @@
 * Pip-Boy: Fixed the Pip-Boy auto-opening/closing when toggled with the power button.
 * Pip-Boy: Fixed being able to open the Pip-Boy while the game pause menu is open.
 * Pip-Boy: Fixed the Pip-Boy remaining open after running a holotape.
+* Pip-Boy: Reintroduced support for automatic weapon holstering to operate the Pip-Boy with a finger (behind the `bHolsterWeaponForOperation` INI config flag).
 * Left-handed: Fixed hand pose for weapon holding using either gun or melee pose (improved, but not perfect).
 * Left-handed: Fixed 15 more weapon offsets to match the new hand pose.
 * Left-handed: Fixed the primary hand sitting off the gun stock during two-handed handling.
@@ -24,7 +25,6 @@
 * Left-handed: Fixed Pip-Boy operation using the right-hand finger and haptics.
 * Left-handed: Fixed fast auto-closing of the Pip-Boy when not looking at it and moving.
 * Left-handed: Allowed operating the Pip-Boy with a finger while holding a weapon.
-* Reintroduced support for automatic weapon holstering to operate the Pip-Boy with a finger (behind the `bHolsterWeaponForOperation` INI config flag).
 
 
 ## v0.75
