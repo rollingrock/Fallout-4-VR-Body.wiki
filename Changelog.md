@@ -4,6 +4,8 @@
 * Body: Added support for **Seated Mode** to adjust the player body when seated, with sane defaults.
 * Body: Fixed incorrect HMD, body height, and body position when using comfort sneak.
 * Body: Fixed issue where looking down moved the body forward and obstructed the view.
+* Body: Fixed incorrect body pitch calculation due to not respecting HMD height offset.
+* Body: Move only the head back to prevent clipping with player view without hiding the head affecting shadow.
 * Body: Removed **ArmsOnlyMode** as it significantly reduced the player hit box.
 * Config: Added new main configuration menu to simplify body adjustments and provide more help information.
 * Weapon: Added support for adjusting weapon scale (size) in the weapon adjustment config.
