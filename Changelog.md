@@ -1,4 +1,6 @@
-## v0.76 (WIP)
+## v0.77 (TBD)
+
+## v0.76
 
 * Support Fallout London VR Attaboy replacement for the Pip-Boy.
 * Support C++ dev FRIK API.
