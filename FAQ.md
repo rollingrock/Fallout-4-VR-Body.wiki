@@ -34,6 +34,14 @@ Grip modes affect how to grip the weapon with the offhand:
 ## GAME CRASHED!
 It happens, it could be bad install (see [installation wiki](https://github.com/rollingrock/Fallout-4-VR-Body/wiki/Installation)), could be related to FRIK, related to conflict between FRIK and other mods, and it could be unrelated to FRIK.  
 
+### Known Crashes
+- Not updating `Fallout4Custom.ini` during manual install, see [installation](https://github.com/rollingrock/Fallout-4-VR-Body/wiki/Installation) wiki page.
+- "Amazing Follower Tweaks" mod is known to conflict with FRIK in the past.
+- Anything that messes directly with the **skeleton** can cause a crash (body, heels, etc.).
+- New Game reported in the past as problematic, I don't believe it still is, but:
+  - Disabling before starting a game and re-enabling just after or after exiting the vault would probably be good enough.
+  - The last confirmed new game conflict was for a combination of 3 mods with skeleton change ([#107](https://github.com/rollingrock/Fallout-4-VR-Body/issues/107)).
+
 ### Reporting Crash Information
 If I, the developer, can reproduce the crash in 95% of the times I can fix it. Help me do so:
 1. Describe in as much details as possible what led to the crash.  
@@ -50,14 +58,6 @@ If I, the developer, can reproduce the crash in 95% of the times I can fix it. H
   - `f4sevr.log` and `f4sevr_loader.log` for mod loading failures.
 - Share the logs via [pastebin.com](https://pastebin.com)
 - **Bonus points** if you set `iLogLevel = 0` in FRIK.ini before reproducing the crash for more debug logs (performance expensive).
-
-### Known Crashes
-- Not updating `Fallout4Custom.ini` during manual install, see [installation](https://github.com/rollingrock/Fallout-4-VR-Body/wiki/Installation) wiki page.
-- "Amazing Follower Tweaks" mod is known to conflict with FRIK in the past.
-- Anything that messes directly with the **skeleton** can cause a crash (body, heels, etc.).
-- New Game reported in the past as problematic, I don't believe it still is, but:
-  - Disabling before starting a game and re-enabling just after or after exiting the vault would probably be good enough.
-  - The last confirmed new game conflict was for a combination of 3 mods with skeleton change ([#107](https://github.com/rollingrock/Fallout-4-VR-Body/issues/107)).
 
 
 ## When I launch the game, I do not see a body!
