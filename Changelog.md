@@ -1,4 +1,5 @@
 ## v0.77
+* Added configurable value for how long to hold thumbsticks to open configuration mode.
 * Fixed potential unable to run/use flashlight on first load after starting a game.
 * Fixed sometimes not being able to save weapon offset if name contain non-ascii characters like Chinese (may require players redoing some offsets).
 * Fixed some weapon attachments effects like [laser pointers](https://www.nexusmods.com/fallout4/mods/12363) not rotated correctly in 2-handed use.
