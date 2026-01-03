@@ -1,4 +1,6 @@
-## v0.77 (WIP)
+## v0.77
+* Fixed potential unable to run/use flashlight on first load after starting a game.
+* Fixed sometimes not being able to save weapon offset if name contain non-ascii characters like Chinese (may require players redoing some offsets).
 * Fixed some weapon attachments effects like [laser pointers](https://www.nexusmods.com/fallout4/mods/12363) not rotated correctly in 2-handed use.
 * Fixed some weapons (without offsets config) becoming invisible when changing cells, loading, and others (broken in v76).
 * Fixed not being able to reposition throwable weapon (broken in v76).
