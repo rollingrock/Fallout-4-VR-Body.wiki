@@ -10,6 +10,9 @@
 * Added API for mods to open their config via FRIK main config UI.
 * Added compatibility support for "Immersive Flashlight VR" mod.
 * Added using Pipboy instead of Attaboy in Fallout London VR.
+* Added API for Virtual Reloads to enabling\disabling offhand weapon gripping feature.
+* Fixed body adjustment issues to make it easier and resolve knee bending.
+* Fixed not respecting fComfortSneakHeight ini setting to control how much to offset the camera.
 
 ## v0.76
 
